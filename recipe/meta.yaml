@@ -3,7 +3,7 @@
 
 package:
   name: r-drr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f4427980dbf7c3ed12c51b166a0fe1feab9f930e2de47bb003ae005958317f96
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
